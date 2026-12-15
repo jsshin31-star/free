@@ -1,2 +1,2 @@
-# free_ai_kr_web
+# free_it_kr_web
 Information of Free charge shopping
